@@ -1,0 +1,9 @@
+__pycache__/
+*.swp
+*.swo
+*.out
+*.db
+*.sql
+housing_rl/data/in/
+housing_rl/wandb/
+dialogue_generation/.ipynb_checkpoints/
